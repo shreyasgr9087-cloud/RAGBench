@@ -1,0 +1,92 @@
+{
+  "files": [
+    {
+      "version": "v2",
+      "tag": "v2.11.0",
+      "url": "https://raw.githubusercontent.com/pydantic/pydantic/v2.11.0/docs/migration.md",
+      "path": "raw/v2/docs/migration.md",
+      "downloaded_at": "2026-12-30T19:06:32.362446+00:00",
+      "sha256": "c177355622f67b076ed810f586684eee1ee9ec5012258823ce53b2304bae0ec8"
+    },
+    {
+      "version": "v2",
+      "tag": "v2.11.0",
+      "url": "https://raw.githubusercontent.com/pydantic/pydantic/v2.11.0/docs/errors/validation_errors.md",
+      "path": "raw/v2/docs/errors/validation_errors.md",
+      "downloaded_at": "2026-12-30T19:06:32.767278+00:00",
+      "sha256": "e340d542818c99af35688edc857e9d1d99fa63a94b04486ef01f5a38e68d18bb"
+    },
+    {
+      "version": "v2",
+      "tag": "v2.11.0",
+      "url": "https://raw.githubusercontent.com/pydantic/pydantic/v2.11.0/docs/concepts/models.md",
+      "path": "raw/v2/docs/concepts/models.md",
+      "downloaded_at": "2026-12-30T19:06:32.710936+00:00",
+      "sha256": "55c3c131ac8bf16ab3b205e0a334d46545b3ff00cfe6850a3df8180f59672dc3"
+    },
+    {
+      "version": "v2",
+      "tag": "v2.11.0",
+      "url": "https://raw.githubusercontent.com/pydantic/pydantic/v2.11.0/docs/concepts/fields.md",
+      "path": "raw/v2/docs/concepts/fields.md",
+      "downloaded_at": "2026-12-30T19:06:32.625649+00:00",
+      "sha256": "b0da065d085b21c7f7ce718b99160f0e2b7d5545c998d1822c01a8c0e95b4527"
+    },
+    {
+      "version": "v2",
+      "tag": "v2.11.0",
+      "url": "https://raw.githubusercontent.com/pydantic/pydantic/v2.11.0/docs/concepts/config.md",
+      "path": "raw/v2/docs/concepts/config.md",
+      "downloaded_at": "2026-12-30T19:06:53.882150+00:00",
+      "sha256": "cc063cbc8c89780674d8c79deb67f7dc601e83b050311776bf48168eb3cd5d0e"
+    },
+    {
+      "version": "v2",
+      "tag": "v2.11.0",
+      "url": "https://raw.githubusercontent.com/pydantic/pydantic/v2.11.0/docs/concepts/validators.md",
+      "path": "raw/v2/docs/concepts/validators.md",
+      "downloaded_at": "2026-12-30T19:06:54.095879+00:00",
+      "sha256": "16dd2c80adcc4199d6edcb2d5dfabd89706ce54e41a9bca46d037967bed3a751"
+    },
+    {
+      "version": "v2",
+      "tag": "v2.11.0",
+      "url": "https://raw.githubusercontent.com/pydantic/pydantic/v2.11.0/docs/concepts/serialization.md",
+      "path": "raw/v2/docs/concepts/serialization.md",
+      "downloaded_at": "2026-12-30T19:06:54.179526+00:00",
+      "sha256": "a4c37dc2475ac029271e3c3070e5831b70d3f3bdea5010ae91f7f4f234d706a8"
+    },
+    {
+      "version": "v2",
+      "tag": "v2.11.0",
+      "url": "https://raw.githubusercontent.com/pydantic/pydantic/v2.11.0/docs/concepts/strict_mode.md",
+      "path": "raw/v2/docs/concepts/strict_mode.md",
+      "downloaded_at": "2026-12-30T19:06:54.223980+00:00",
+      "sha256": "68b4769ee85263ffd58381ca24a46c3ed796146e5cf9869ba786f849f4e1802a"
+    },
+    {
+      "version": "v1",
+      "tag": "v1.10.21",
+      "url": "https://raw.githubusercontent.com/pydantic/pydantic/v1.10.21/docs/usage/models.md",
+      "path": "raw/v1/docs/usage/models.md",
+      "downloaded_at": "2026-12-30T19:07:15.356066+00:00",
+      "sha256": "93a04c0e93631d0e7be8910014a3176b07502b4852e5ba606ffa693d7c2a6c21"
+    },
+    {
+      "version": "v1",
+      "tag": "v1.10.21",
+      "url": "https://raw.githubusercontent.com/pydantic/pydantic/v1.10.21/docs/usage/model_config.md",
+      "path": "raw/v1/docs/usage/model_config.md",
+      "downloaded_at": "2026-12-30T19:07:15.565982+00:00",
+      "sha256": "61536853429f1286b9d024e3f9fa3461cd88c78a217e58968e9d23fdaf3d191d"
+    },
+    {
+      "version": "v1",
+      "tag": "v1.10.21",
+      "url": "https://raw.githubusercontent.com/pydantic/pydantic/v1.10.21/docs/usage/validators.md",
+      "path": "raw/v1/docs/usage/validators.md",
+      "downloaded_at": "2026-12-30T19:07:15.672082+00:00",
+      "sha256": "d310eb09d07df7eb75382fca955e2fdc38af5d7f89ce329afe818177cab4088d"
+    }
+  ]
+}

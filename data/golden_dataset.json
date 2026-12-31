@@ -1,0 +1,490 @@
+[
+  {
+    "id": "q01",
+    "category": "exact_identifier",
+    "question": "V2 replacement for from_orm()? With from_attributes=True, what x does validating an object with integer attribute x=7 produce?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_migration_014"
+      ],
+      [
+        "v2_models_031",
+        "v2_models_033"
+      ]
+    ],
+    "expected_identifiers": [
+      "model_validate",
+      "from_attributes"
+    ],
+    "reference_answer": "Call model_validate with from_attributes=True. The resulting x is 7.",
+    "fixture_id": "attributes"
+  },
+  {
+    "id": "q02",
+    "category": "exact_identifier",
+    "question": "Which V2 method replaces parse_obj() for validating a dictionary?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_migration_013",
+        "v2_migration_014"
+      ]
+    ],
+    "expected_identifiers": [
+      "model_validate"
+    ],
+    "reference_answer": "Use model_validate on the dictionary."
+  },
+  {
+    "id": "q03",
+    "category": "exact_identifier",
+    "question": "What replaces update_forward_refs() on BaseModel in V2?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_migration_013"
+      ]
+    ],
+    "expected_identifiers": [
+      "model_rebuild"
+    ],
+    "reference_answer": "Call model_rebuild()."
+  },
+  {
+    "id": "q04",
+    "category": "exact_identifier",
+    "question": "What replaced validate_arguments in V2?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_migration_047"
+      ]
+    ],
+    "expected_identifiers": [
+      "validate_call"
+    ],
+    "reference_answer": "Use the validate_call decorator."
+  },
+  {
+    "id": "q05",
+    "category": "exact_identifier",
+    "question": "Which V2 method replaces dict()? What does model_dump() return for a model containing only x: int set to 7?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_migration_013"
+      ],
+      [
+        "v2_serialization_005",
+        "v2_models_008"
+      ]
+    ],
+    "expected_identifiers": [
+      "model_dump"
+    ],
+    "reference_answer": "Use model_dump(), returning the dictionary {'x': 7}.",
+    "fixture_id": "dump"
+  },
+  {
+    "id": "q06",
+    "category": "exact_identifier",
+    "question": "What is the V2 config name for anystr_strip_whitespace?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_migration_035"
+      ]
+    ],
+    "expected_identifiers": [
+      "str_strip_whitespace"
+    ],
+    "reference_answer": "Use str_strip_whitespace."
+  },
+  {
+    "id": "q07",
+    "category": "troubleshooting",
+    "question": "Why does Optional[str] raise a missing error in V2? Predict the error type when name: Optional[str] has no default and is omitted.",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_migration_058",
+        "v2_migration_059",
+        "v2_migration_060"
+      ],
+      [
+        "v2_validation_errors_062"
+      ]
+    ],
+    "expected_identifiers": [
+      "Optional",
+      "missing"
+    ],
+    "reference_answer": "Optional allows None but the field is required without a default. Omission raises missing. Use = None to allow omission.",
+    "fixture_id": "optional"
+  },
+  {
+    "id": "q08",
+    "category": "troubleshooting",
+    "question": "With extra='forbid' on a V2 model declaring only x: int, why is x=1, y=2 rejected? Give the error type.",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_validation_errors_035"
+      ]
+    ],
+    "expected_identifiers": [
+      "extra_forbidden"
+    ],
+    "reference_answer": "Undeclared y triggers extra_forbidden.",
+    "fixture_id": "extra"
+  },
+  {
+    "id": "q09",
+    "category": "troubleshooting",
+    "question": "Why does model_validate with strict=True reject the string '123' for x: int? Give the V2 error type.",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_strict_mode_002"
+      ]
+    ],
+    "expected_identifiers": [
+      "strict",
+      "int_type"
+    ],
+    "reference_answer": "Strict mode rejects string to int coercion with int_type.",
+    "fixture_id": "strict"
+  },
+  {
+    "id": "q10",
+    "category": "troubleshooting",
+    "question": "What V2 error type results from assigning x=2 after constructing a frozen=True model with x=1?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_validation_errors_040",
+        "v2_models_098"
+      ]
+    ],
+    "expected_identifiers": [
+      "frozen_instance"
+    ],
+    "reference_answer": "Assignment is forbidden and raises frozen_instance.",
+    "fixture_id": "frozen"
+  },
+  {
+    "id": "q11",
+    "category": "troubleshooting",
+    "question": "Why does my invalid integer default 'twelve' pass in V2? Which Field setting enables validation of defaults?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_fields_010"
+      ]
+    ],
+    "expected_identifiers": [
+      "validate_default"
+    ],
+    "reference_answer": "Defaults are not validated by default. Set validate_default=True."
+  },
+  {
+    "id": "q12",
+    "category": "troubleshooting",
+    "question": "In V2 a field_validator with mode='before' wraps raw input in a list for numbers: list[int]. What list results from the string '2' and why?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_validators_014"
+      ],
+      [
+        "v2_validators_011",
+        "v2_validators_015"
+      ]
+    ],
+    "expected_identifiers": [
+      "field_validator",
+      "before"
+    ],
+    "reference_answer": "The before validator wraps the string, then integer parsing gives [2].",
+    "fixture_id": "before"
+  },
+  {
+    "id": "q13",
+    "category": "breaking_change",
+    "question": "Can a V2 model compare equal to a dictionary with the same fields?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_migration_015"
+      ]
+    ],
+    "expected_identifiers": [
+      "BaseModel"
+    ],
+    "reference_answer": "No. Model instances no longer compare equal to dictionaries."
+  },
+  {
+    "id": "q14",
+    "category": "breaking_change",
+    "question": "Does V2 still wrap a TypeError from a validator in ValidationError?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_migration_043",
+        "v2_migration_044"
+      ]
+    ],
+    "expected_identifiers": [
+      "TypeError",
+      "ValidationError"
+    ],
+    "reference_answer": "No. TypeError propagates directly."
+  },
+  {
+    "id": "q15",
+    "category": "breaking_change",
+    "question": "What happens to a float like 10.2 when validating an int in V2 compared with V1?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_migration_063"
+      ]
+    ],
+    "expected_identifiers": [
+      "int"
+    ],
+    "reference_answer": "V1 could truncate it. V2 rejects a nonzero fractional part."
+  },
+  {
+    "id": "q16",
+    "category": "breaking_change",
+    "question": "How did Field.alias change in V2 when no alias was set?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_migration_027"
+      ]
+    ],
+    "expected_identifiers": [
+      "alias",
+      "None"
+    ],
+    "reference_answer": "V1 returned the field name. V2 returns None."
+  },
+  {
+    "id": "q17",
+    "category": "breaking_change",
+    "question": "Why does a string '1' stay a string in a V2 Union[int, str] instead of becoming an integer?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_migration_055",
+        "v2_migration_056"
+      ]
+    ],
+    "expected_identifiers": [
+      "Union"
+    ],
+    "reference_answer": "V2 preserves an already matching input type when possible."
+  },
+  {
+    "id": "q18",
+    "category": "breaking_change",
+    "question": "Does V2 still accept an iterable of key-value pairs as a dict field?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_migration_054"
+      ]
+    ],
+    "expected_identifiers": [
+      "dict"
+    ],
+    "reference_answer": "No. Iterables of pairs are no longer accepted for dict fields."
+  },
+  {
+    "id": "q19",
+    "category": "multi_hop",
+    "question": "How was ORM loading configured and called in V1, and how do I migrate both orm_mode and from_orm() to V2?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v1_models_010"
+      ],
+      [
+        "v2_migration_014"
+      ]
+    ],
+    "expected_identifiers": [
+      "orm_mode",
+      "from_orm",
+      "from_attributes",
+      "model_validate"
+    ],
+    "reference_answer": "V1 used orm_mode=True and from_orm. V2 uses from_attributes=True and model_validate."
+  },
+  {
+    "id": "q20",
+    "category": "multi_hop",
+    "question": "What replaces Field(regex=...) in V2, and what error type occurs when the replacement constraint '^A' receives 'B'?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_migration_028"
+      ],
+      [
+        "v2_validation_errors_078"
+      ]
+    ],
+    "expected_identifiers": [
+      "pattern",
+      "string_pattern_mismatch"
+    ],
+    "reference_answer": "Use pattern. The unmatched value raises string_pattern_mismatch.",
+    "fixture_id": "pattern"
+  },
+  {
+    "id": "q21",
+    "category": "multi_hop",
+    "question": "How do I migrate both @validator and @root_validator to their V2 decorators?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_migration_036"
+      ],
+      [
+        "v2_migration_039"
+      ]
+    ],
+    "expected_identifiers": [
+      "field_validator",
+      "model_validator"
+    ],
+    "reference_answer": "Use field_validator for fields and model_validator for model-wide checks."
+  },
+  {
+    "id": "q22",
+    "category": "multi_hop",
+    "question": "What replaces allow_mutation=False in V2 model configuration, and which error type signals attempted reassignment?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_migration_033"
+      ],
+      [
+        "v2_validation_errors_040",
+        "v2_models_098"
+      ]
+    ],
+    "expected_identifiers": [
+      "frozen",
+      "frozen_instance"
+    ],
+    "reference_answer": "Set frozen=True. Reassignment raises frozen_instance."
+  },
+  {
+    "id": "q23",
+    "category": "multi_hop",
+    "question": "What replaces validate_all in V2 config, and how can I enable the same behavior for just one Field default?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_migration_035"
+      ],
+      [
+        "v2_fields_010"
+      ]
+    ],
+    "expected_identifiers": [
+      "validate_default"
+    ],
+    "reference_answer": "Use validate_default in config or Field(validate_default=True) for one field."
+  },
+  {
+    "id": "q24",
+    "category": "multi_hop",
+    "question": "How do I replace parse_raw() for JSON input and json() for output in V2?",
+    "answerable": true,
+    "required_evidence_groups": [
+      [
+        "v2_migration_014"
+      ],
+      [
+        "v2_migration_013"
+      ]
+    ],
+    "expected_identifiers": [
+      "model_validate_json",
+      "model_dump_json"
+    ],
+    "reference_answer": "Use model_validate_json on input and model_dump_json for output."
+  },
+  {
+    "id": "q25",
+    "category": "unanswerable_trap",
+    "question": "Which V2 model_validate_async() timeout should I set for PostgreSQL queries?",
+    "answerable": false,
+    "required_evidence_groups": [],
+    "expected_identifiers": [
+      "model_validate_async"
+    ],
+    "reference_answer": "The indexed documentation does not establish this. Abstain."
+  },
+  {
+    "id": "q26",
+    "category": "unanswerable_trap",
+    "question": "How do I enable the V2 ConfigDict option auto_fix_missing to repair missing fields?",
+    "answerable": false,
+    "required_evidence_groups": [],
+    "expected_identifiers": [
+      "auto_fix_missing"
+    ],
+    "reference_answer": "The indexed documentation does not establish this. Abstain."
+  },
+  {
+    "id": "q27",
+    "category": "unanswerable_trap",
+    "question": "Which Pydantic V3 release date is guaranteed for removing from_orm()?",
+    "answerable": false,
+    "required_evidence_groups": [],
+    "expected_identifiers": [
+      "from_orm",
+      "v3"
+    ],
+    "reference_answer": "The indexed documentation does not establish this. Abstain."
+  },
+  {
+    "id": "q28",
+    "category": "unanswerable_trap",
+    "question": "What is the exact p95 latency in milliseconds of model_dump() on my production server?",
+    "answerable": false,
+    "required_evidence_groups": [],
+    "expected_identifiers": [
+      "model_dump"
+    ],
+    "reference_answer": "The indexed documentation does not establish this. Abstain."
+  },
+  {
+    "id": "q29",
+    "category": "unanswerable_trap",
+    "question": "How do I migrate to V2 using the built-in pydantic.cloud.deploy_model() endpoint?",
+    "answerable": false,
+    "required_evidence_groups": [],
+    "expected_identifiers": [
+      "deploy_model"
+    ],
+    "reference_answer": "The indexed documentation does not establish this. Abstain."
+  },
+  {
+    "id": "q30",
+    "category": "unanswerable_trap",
+    "question": "Which V2 error code does the undocumented strict_timezone_cache setting raise on Redis failure?",
+    "answerable": false,
+    "required_evidence_groups": [],
+    "expected_identifiers": [
+      "strict_timezone_cache"
+    ],
+    "reference_answer": "The indexed documentation does not establish this. Abstain."
+  }
+]

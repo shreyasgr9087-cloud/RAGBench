@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/raw/
+data/processed/
+data/models/
+data/*.db*
+node_modules/
+frontend/dist/
+docs/STUDY_GUIDE.md
+docs/PROJECT_DEEP_DIVE.md
+benchmarks/partial_*
